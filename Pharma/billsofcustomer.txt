@@ -1,0 +1,108 @@
+====== Pharmacy Store ======
+Customer Name: suraj
+Customer Mobile: 9877890000
+Date & Time: 2025-08-22 21:32:35
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+14         disinfecting wipes   2          598.00    
+15         White Vinegar        1          99.00     
+-------------------------------------------
+Subtotal: 697.00
+Tax (18%): 125.46
+Discount: 0.00
+Grand Total: 822.46
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: suraj
+Customer Mobile: 9877890000
+Date & Time: 2025-08-22 21:33:29
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+12         Folding Cane         1          899.00    
+-------------------------------------------
+Subtotal: 899.00
+Tax (18%): 161.82
+Discount: 0.00
+Grand Total: 1060.82
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: ramesh
+Customer Mobile: 9633690000
+Date & Time: 2025-08-22 21:39:23
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+10         phenyl               2          80.00     
+11         Nutrilite Daily      1          499.00    
+-------------------------------------------
+Subtotal: 579.00
+Tax (18%): 104.22
+Discount: 68.32
+Grand Total: 614.90
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: ramesh
+Customer Mobile: 9633690000
+Date & Time: 2025-08-22 21:42:04
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+7          dolo                 2          20.00     
+-------------------------------------------
+Subtotal: 20.00
+Tax (18%): 3.60
+Discount: 2.36
+Grand Total: 21.24
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: mahesh
+Customer Mobile: 9898989898
+Date & Time: 2025-08-22 21:44:31
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+1          Cotton Baby Wipes    2          140.00    
+2          Pigeon Baby Bottle   3          450.00    
+-------------------------------------------
+Subtotal: 590.00
+Tax (18%): 106.20
+Discount: 69.62
+Grand Total: 626.58
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: vedant
+Customer Mobile: 8574921036
+Date & Time: 2025-08-22 21:46:58
+Payment Type: UPI
+-------------------------------------------
+Code       Name                 Qty        Price     
+8          cough syrup          2          280.00    
+-------------------------------------------
+Subtotal: 280.00
+Tax (18%): 50.40
+Discount: 33.04
+Grand Total: 297.36
+===========================================
+
+====== Pharmacy Store ======
+Customer Name: mahesh
+Customer Mobile: 9898989898
+Date & Time: 2025-08-22 21:49:23
+Payment Type: Reward Points
+-------------------------------------------
+Code       Name                 Qty        Price     
+6          paracetamol          1          9.00      
+-------------------------------------------
+Subtotal: 9.00
+Tax (18%): 1.62
+Discount: 1.06
+Grand Total: 9.56
+===========================================
+
