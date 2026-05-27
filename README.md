@@ -66,24 +66,6 @@ This system helps pharmacies manage their daily operations including:
 | saleitems | Individual items in each sale | sale_code, prod_code, prod_name, prod_quantity, prod_price |
 | log | Audit trail of operations | log_code, product_code, operation, log_timestamp |
 
-### Stored Procedures
-
-| Procedure Name | Purpose |
-|----------------|---------|
-| viewAllProducts() | Retrieve all products |
-| viewProductByCode() | Get product by product code |
-| viewProductByType() | Filter products by type (Generic/Non Generic) |
-| viewProductByMfg() | Filter products by manufacturer name |
-| checkStock() | Get products with low stock (quantity < 10) |
-| getExpiredProducts() | Get all expired products |
-| getExpiringProducts() | Get products expiring within 7 days |
-| viewAllCustomers() | Retrieve all customer records |
-| getAllSales() | Get all sales transactions |
-| getSalesByPayment() | Filter sales by payment method |
-| getSalesByDate() | Filter sales by date range |
-| sumOfAmtGain() | Calculate total revenue |
-| sumOfAmtGainByUPI() | Calculate revenue from UPI payments |
-| sumOfAmtGainByRp() | Calculate revenue from Reward Points |
 
 ## Prerequisites
 
