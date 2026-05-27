@@ -1,78 +1,96 @@
 # Pharmacy-Store
 
-A complete console-based Pharmacy Management System built in Java with MySQL backend. This system manages products, customers, billing, sales tracking, inventory control, and admin operations with features like reward points, OTP verification, and comprehensive reporting.
+A Java-based console application for managing pharmacy operations including product inventory, customer management, billing, sales tracking, and admin controls with MySQL database.
 
-## 📋 Table of Contents
-- [Project Overview](#project-overview)
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Database Design](#database-design)
-- [Installation Guide](#installation-guide)
-- [How to Use](#how-to-use)
-- [Business Logic](#business-logic)
-- [Code Structure](#code-structure)
-- [OOP Concepts Demonstrated](#oop-concepts-demonstrated)
-- [Sample Screenshots](#sample-screenshots)
-- [Future Enhancements](#future-enhancements)
-- [Contributing](#contributing)
-- [License](#license)
+## Project Overview
 
----
-
-## 🎯 Project Overview
-
-The **Pharmacy Management System** is a Java-based desktop application that helps pharmacy stores manage their daily operations efficiently. It provides separate interfaces for customers and administrators, handling everything from product browsing to sales reporting.
-
-### Problem Solved
-- Manual inventory management is error-prone
-- Tracking customer purchase history is difficult
-- Managing expired products manually leads to losses
-- No automated reward system for loyal customers
-- Difficult to generate sales reports
-
-### Solution
-This system automates the entire pharmacy workflow including:
+This system helps pharmacies manage their daily operations including:
 - Product inventory management
 - Customer registration and authentication
-- Purchase processing with multiple payment options
-- Reward points system to encourage loyalty
-- Automated expiry tracking and alerts
-- Comprehensive sales reporting
+- Purchase processing with payment options
+- Reward points system
+- Expiry date tracking
+- Sales reporting
 
----
+## Features
 
-## ✨ Key Features
+### Customer Features
+- Register with name, phone number, password, and security question
+- Login using phone number and password
+- Reset forgotten password using security question
+- View products filtered by usage, type, or manufacturer
+- Search products by name
+- Add products to cart with quantity selection
+- Purchase products with OTP verification
+- Pay using UPI or Reward Points
+- View past purchase bills
+- View profile and reward points balance
 
-### 👤 Customer Features
+### Admin Features
+- Secure admin login
+- Add, update, and delete products
+- View products by code, quantity, expiry date, type, or manufacturer
+- View low stock alerts (quantity less than 10)
+- View expired products and products expiring within 7 days
+- View all customers
+- Sort customers by orders count or reward points
+- View all sales reports
+- Filter sales by payment method or date range
+- View all customer bills
+- Search bills by customer name
+- View activity logs of product operations
+- Track total revenue
 
-| Feature | Description |
-|---------|-------------|
-| **User Registration** | Register with name, phone number, password, and security question |
-| **Secure Login** | Login using phone number and password with 3 attempts limit |
-| **Password Reset** | Reset forgotten password using security question verification |
-| **View Products** | Browse products filtered by usage, type, or manufacturer |
-| **Search Products** | Search products by name with partial matching |
-| **Shopping Cart** | Add multiple products to cart with quantity selection |
-| **Purchase Products** | Complete purchase with OTP verification |
-| **Payment Options** | Pay via UPI or Reward Points |
-| **View Bills** | View all past purchase bills |
-| **Profile View** | Check personal details and reward points balance |
+## Technology Stack
 
-### 👑 Admin Features
+| Category | Technology |
+|----------|------------|
+| Programming Language | Java (JDK 8+) |
+| Database | MySQL 8.0 |
+| Database Connectivity | JDBC (MySQL Connector/J) |
+| Architecture | Console-based (CLI) |
+| Custom Data Structure | LinkedList Implementation |
+| File Storage | Text Files (.txt) |
+| Development Environment | IntelliJ IDEA / Eclipse / VS Code |
+| Operating System | Windows / Linux / macOS |
 
-| Category | Features |
-|----------|----------|
-| **Product Management** | Add, Update, Delete products |
-| **Product Views** | View all / by code / by quantity / by expiry / by type / by manufacturer |
-| **Stock Alerts** | Automatic low stock notifications |
-| **Expiry Management** | View expired products & products expiring within 7 days |
-| **Customer Management** | View all customers, sort by orders count or reward points |
-| **Sales Reports** | View all sales / filter by payment method / filter by date range |
-| **Bill Management** | View all customer bills, search bills by customer name |
-| **Activity Logs** | Track all product addition, update, deletion operations |
-| **Revenue Tracking** | View total revenue, UPI revenue, and Reward Points revenue |
+## Database Schema
 
----
+| Table Name | Description | Key Columns |
+|------------|-------------|-------------|
+| products | Stores all product information | prod_code, prod_name, prod_price, prod_quantity, prod_expiry |
+| customer | Stores customer accounts | cust_code, cust_name, cust_mobile, cust_passwd, cust_rewardpoint |
+| admin | Stores admin credentials | admin_passwd |
+| cart | Temporary cart storage | cust_mobile, prod_code, prod_name, prod_price |
+| sales | Main sales records | sale_code, cust_name, cust_mobile, sale_date, total, pay_type |
+| saleitems | Individual items in each sale | sale_code, prod_code, prod_name, prod_quantity, prod_price |
+| log | Audit trail of operations | log_code, product_code, operation, log_timestamp |
 
-## 🛠 Technology Stack
+### Stored Procedures
+
+| Procedure Name | Purpose |
+|----------------|---------|
+| viewAllProducts() | Retrieve all products |
+| viewProductByCode() | Get product by product code |
+| viewProductByType() | Filter products by type (Generic/Non Generic) |
+| viewProductByMfg() | Filter products by manufacturer name |
+| checkStock() | Get products with low stock (quantity < 10) |
+| getExpiredProducts() | Get all expired products |
+| getExpiringProducts() | Get products expiring within 7 days |
+| viewAllCustomers() | Retrieve all customer records |
+| getAllSales() | Get all sales transactions |
+| getSalesByPayment() | Filter sales by payment method |
+| getSalesByDate() | Filter sales by date range |
+| sumOfAmtGain() | Calculate total revenue |
+| sumOfAmtGainByUPI() | Calculate revenue from UPI payments |
+| sumOfAmtGainByRp() | Calculate revenue from Reward Points |
+
+## Prerequisites
+
+| Requirement | Version | Download Link |
+|-------------|---------|---------------|
+| Java JDK | 8 or higher | https://www.oracle.com/java/technologies/downloads/ |
+| MySQL Server | 5.7 or higher | https://dev.mysql.com/downloads/mysql/ |
+| MySQL Connector/J | 8.0 or higher | https://dev.mysql.com/downloads/connector/j/ |
+| XAMPP (optional) | Latest | https://www.apachefriends.org/ |
+
